@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+#ddev-generated
+## Description: Currency exchange rates and conversion with the UniRate CLI
+## Usage: unirate [command] [flags]
+## Example: "ddev unirate convert 100 USD EUR" or "ddev unirate rates EUR --json" or "ddev unirate vat DE"
+exec unirate "$@"

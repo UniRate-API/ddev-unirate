@@ -1,0 +1,11 @@
+name: unirate
+ddev_version_constraint: ">= v1.24.0"
+
+project_files:
+  - web-build/Dockerfile.unirate
+  - commands/web/unirate
+
+post_install_actions:
+  - |
+    #ddev-description: Remind how to set the API key
+    echo "Set your UniRate API key with: ddev dotenv set .ddev/.env --unirate-api-key=YOUR_KEY (free at https://unirateapi.com), then ddev restart"
